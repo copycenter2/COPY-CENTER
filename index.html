@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COPY CENTER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo">
+            <img src="imagens/logo.png" alt="Logo COPY CENTER">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção Home -->
+    <section id="home" class="home-section">
+        <h1>Bem-vindo à COPY CENTER</h1>
+        <p>Qualidade em impressões, material escolar e serviços de papelaria.</p>
+        <img src="imagens/home.jpg" alt="Foto destaque ao ar livre">
+    </section>
+
+    <!-- Seção Serviços -->
+    <section id="servicos" class="servicos-section">
+        <h2>Nossos Serviços</h2>
+        <div class="servicos-grid">
+            <div class="servico-card" onclick="abrirPopup('popup1')">
+                <h3>Cópias e Impressões</h3>
+            </div>
+            <div class="servico-card" onclick="abrirPopup('popup2')">
+                <h3>Criação de Banners e Logotipos</h3>
+            </div>
+            <div class="servico-card" onclick="abrirPopup('popup3')">
+                <h3>Fotos tipo Passe</h3>
+            </div>
+            <div class="servico-card" onclick="abrirPopup('popup4')">
+                <h3>Digitação e Encadernação</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pop-ups de Serviços -->
+    <div id="popup1" class="popup">
+        <div class="popup-content">
+            <span class="fechar" onclick="fecharPopup('popup1')">&times;</span>
+            <h3>Cópias e Impressões</h3>
+            <p>Oferecemos cópias coloridas e preto e branco com qualidade profissional.</p>
+            <img src="imagens/copias.jpg" alt="Cópias e Impressões">
+        </div>
+    </div>
+    <div id="popup2" class="popup">
+        <div class="popup-content">
+            <span class="fechar" onclick="fecharPopup('popup2')">&times;</span>
+            <h3>Banners e Logotipos</h3>
+            <p>Criação de banners personalizados e logotipos únicos para sua marca.</p>
+            <img src="imagens/banners.jpg" alt="Banners e Logotipos">
+        </div>
+    </div>
+    <div id="popup3" class="popup">
+        <div class="popup-content">
+            <span class="fechar" onclick="fecharPopup('popup3')">&times;</span>
+            <h3>Fotos tipo Passe</h3>
+            <p>Fotos tipo passe rápidas e de qualidade para documentos.</p>
+            <img src="imagens/fotopasse.jpg" alt="Fotos tipo Passe">
+        </div>
+    </div>
+    <div id="popup4" class="popup">
+        <div class="popup-content">
+            <span class="fechar" onclick="fecharPopup('popup4')">&times;</span>
+            <h3>Digitação e Encadernação</h3>
+            <p>Serviços completos de digitação e encadernação para trabalhos escolares e empresariais.</p>
+            <img src="imagens/digitacao.jpg" alt="Digitação e Encadernação">
+        </div>
+    </div>
+
+    <!-- Seção Produtos -->
+    <section id="produtos" class="produtos-section">
+        <h2>Produtos</h2>
+        <div class="produtos-grid">
+            <div class="produto-card">
+                <img src="imagens/caderno.jpg" alt="Caderno">
+                <h3>Cadernos</h3>
+            </div>
+            <div class="produto-card">
+                <img src="imagens/caneta.jpg" alt="Caneta">
+                <h3>Canetas</h3>
+            </div>
+            <div class="produto-card">
+                <img src="imagens/mochila.jpg" alt="Mochila">
+                <h3>Mochilas</h3>
+            </div>
+            <div class="produto-card">
+                <img src="imagens/lapis.jpg" alt="Lápis">
+                <h3>Lápis e Lápis de Cor</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" class="galeria-section">
+        <h2>Galeria</h2>
+        <div class="galeria-grid">
+            <img src="imagens/galeria1.jpg" alt="Galeria 1">
+            <img src="imagens/galeria2.jpg" alt="Galeria 2">
+            <img src="imagens/galeria3.jpg" alt="Galeria 3">
+            <img src="imagens/galeria4.jpg" alt="Galeria 4">
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato-section">
+        <h2>Contato</h2>
+        <div class="contato-buttons">
+            <a href="https://wa.me/258848568916" target="_blank" class="btn-whatsapp">
+                <img src="imagens/whatsapp.png" alt="WhatsApp"> WhatsApp
+            </a>
+            <a href="tel:+258878768916" class="btn-telefone">
+                <img src="imagens/telefone.png" alt="Telefone"> Ligar
+            </a>
+        </div>
+        <p>Endereço: Km 15, Matola, Moçambique</p>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2025 COPY CENTER. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

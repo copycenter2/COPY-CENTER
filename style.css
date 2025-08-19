@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #0066cc;
+    color: #fff;
+}
+header .logo img { height: 60px; }
+nav ul { list-style: none; display: flex; gap: 15px; }
+nav ul li a { color: #fff; text-decoration: none; font-weight: bold; }
+.home-section { text-align: center; padding: 40px 20px; }
+.home-section img { width: 80%; max-width: 600px; border-radius: 10px; }
+.servicos-section { padding: 40px 20px; background-color: #e6f2ff; }
+.servicos-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+.servico-card { background-color: #fff; padding: 20px; width: 200px; text-align: center; border-radius: 10px; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.servico-card:hover { transform: scale(1.05); transition: 0.3s; }
+.popup { display: none; position: fixed; top:0; left:0; width: 100%; height:100%; background: rgba(0,0,0,0.6); justify-content: center; align-items: center; }
+.popup-content { background: #fff; padding: 20px; border-radius:10px; position: relative; max-width: 500px; width: 90%; text-align: center; }
+.popup-content img { width: 80%; margin-top: 10px; }
+.fechar { position: absolute; top:10px; right:15px; cursor: pointer; font-size: 20px; }
+.produtos-section { padding: 40px 20px; }
+.produtos-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+.produto-card { background-color: #fff; padding: 15px; border-radius:10px; text-align: center; width:180px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.produto-card img { width: 100%; border-radius:5px; }
+.galeria-section { padding: 40px 20px; background-color: #e6f2ff; }
+.galeria-grid { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.galeria-grid img { width: 200px; border-radius: 5px; }
+.contato-section { padding: 40px 20px; text-align: center; }
+.contato-buttons a { display: inline-flex; align-items: center; gap:10px; margin: 10px; padding:10px 20px; background-color: #25D366; color:#fff; text-decoration:none; border-radius:5px; font-weight:bold; }
+.btn-telefone { background-color:#0066cc; }
+.contato-buttons img { width:20px; }
+footer { background-color: #0066cc; color: #fff; text-align: center; padding: 15px 0; }
